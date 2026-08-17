@@ -1,29 +1,30 @@
-h1 {
-  font-size: 20px;
+h1 {   
+  font-size: 20px;   
+  font-family: Arial; 
+}
+h2 {   
+  font-size: 25px;   
+  font-family: Arial; 
+}
+h3 {   
+  font-family: Arial;   
+  font-size: 14px;   
+}
+header {   
+  background-color: blue;   
+  text-align: right;   
+  height: 85px; 
+}
+th, td {   
+  padding: 8px;   
+  text-align: left;   
+  border-bottom: 1px solid #ddd;   
   font-family: Arial;
 }
-
-h2 {
-  font-size: 25px;
-  font-family: Arial;
-}
-
-h3 {
-  font-family: Arial;
-}
-
-p {
-  font-size: 14px;
-  font-family: Arial;
-}
-
-header {
-  background-color: blue;
-  text-align: right;
-  height: 85px;
-}
-
-header img {
-  width: 80px;
-  height: auto;
+tr:nth-child(odd) {
+  background-color: #f2f2f2;
+} 
+header img {   
+  width: 80px;   
+  height: auto; 
 }
